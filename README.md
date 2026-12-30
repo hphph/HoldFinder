@@ -4,7 +4,7 @@ Procedural climbing animation in Unity. Holds are detected automatically from th
 
 [![Climbing demo](docs/preview.gif)](https://www.youtube.com/watch?v=U2lCXhmHG2U)
 
-**[▶ Full video (3:35)](https://www.youtube.com/watch?v=U2lCXhmHG2U)**
+**[▶️ Full video (3:35)](https://www.youtube.com/watch?v=U2lCXhmHG2U)**
 
 *Yellow holds are in reach, green holds are in use.*
 
